@@ -36,6 +36,18 @@ ensuring financial data consistency.
 
 ------------------------------------------------------------------------
 
+## Project Structure
+
+src/
+- components/ → Reusable UI components
+- services/ → Mock data service layer
+- data/ → Static mock charge data
+- styles/ → Application styling
+
+This separation keeps business logic independent from UI rendering and makes the system easier to extend with real APIs in the future.
+
+------------------------------------------------------------------------
+
 ## Data Model
 
 Each charge contains:
@@ -130,12 +142,10 @@ npm run dev
 
 ## Conclusion
 
-This solution prioritizes:
+This solution prioritizes data integrity, clarity of financial logic,
+and controlled user interactions. 
 
--   Data integrity
--   Clear financial logic
--   Controlled user interactions
--   Maintainable structure
+It intentionally avoids unnecessary complexity while maintaining
+a clean structure that can be extended to support real backend APIs,
+authentication, or scaling requirements in a production environment.
 
-The implementation avoids unnecessary complexity while remaining
-extensible.
